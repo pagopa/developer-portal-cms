@@ -1,5 +1,11 @@
 # strapi-cms
 
+## 6.5.0
+
+### Minor Changes
+
+- c6c1922: Add the Qualtrics single type
+
 ## 6.4.0
 
 ### Minor Changes
