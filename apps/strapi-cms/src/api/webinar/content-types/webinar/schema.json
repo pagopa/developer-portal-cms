@@ -108,6 +108,16 @@
       },
       "required": true
     },
+    "disableQuestions": {
+      "type": "boolean",
+      "default": false,
+      "required": false,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
     "relatedLinks": {
       "type": "component",
       "repeatable": false,
