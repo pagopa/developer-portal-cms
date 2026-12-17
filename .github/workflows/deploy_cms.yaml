@@ -87,7 +87,10 @@ jobs:
             provenance: false
 
       - name: Generate task-definition file
-        run: aws ecs describe-task-definition --task-definition cms-task-def --query taskDefinition > task-definition.json
+        run: |
+          aws ecs describe-task-definition --task-definition cms-task-def --query taskDefinition \
+            | jq 'del(.taskDefinitionArn, .revision, .status, .requiresAttributes, .compatibilities, .registeredAt, .registeredBy)' \
+            > task-definition.json
 
       - name: Update ImageTag in task-definition
         id: task-def
@@ -149,7 +152,10 @@ jobs:
             provenance: false
 
       - name: Generate task-definition file
-        run: aws ecs describe-task-definition --task-definition cms-task-def --query taskDefinition > task-definition.json
+        run: |
+          aws ecs describe-task-definition --task-definition cms-task-def --query taskDefinition \
+            | jq 'del(.taskDefinitionArn, .revision, .status, .requiresAttributes, .compatibilities, .registeredAt, .registeredBy)' \
+            > task-definition.json
 
       - name: Update ImageTag in task-definition
         id: task-def
