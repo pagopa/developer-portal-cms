@@ -1,5 +1,11 @@
 # strapi-cms
 
+## 6.5.1
+
+### Patch Changes
+
+- 016d7ed: Add disableQuestions field to webinars
+
 ## 6.5.0
 
 ### Minor Changes
